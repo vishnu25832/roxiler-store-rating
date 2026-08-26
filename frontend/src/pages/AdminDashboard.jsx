@@ -4,7 +4,7 @@ import { useAuth } from '../context/useAuth';
 import AdminCreateUser from '../components/AdminCreateUser';
 import AdminCreateStore from '../components/AdminCreateStore';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://roxiler-store-rating-47np.onrender.com/api';
 
 function AdminDashboard() {
   const { user, logout } = useAuth();
