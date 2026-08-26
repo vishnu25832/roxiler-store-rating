@@ -1,10 +1,9 @@
 import axios from 'axios';
 
+const API_URL = import.meta.env.VITE_API_URL;
+
 const api = axios.create({
-  const API_URL = import.meta.env.VITE_API_URL;
-  headers: {
-    'Content-Type': 'application/json'
-  }
+  baseURL: API_URL,
 });
 
 api.interceptors.request.use((config) => {
