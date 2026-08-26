@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import axios from 'axios';
 import { useAuth } from '../context/useAuth';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://roxiler-store-rating-47np.onrender.com/api';
 
 function UserStores() {
   const { user, logout } = useAuth();
