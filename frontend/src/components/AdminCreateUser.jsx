@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import axios from 'axios';
-const API_URL = 'https://roxiler-store-rating-47np.onrender.com/api';
+const API_URL = import.meta.env.VITE_API_URL;
 
 function AdminCreateUser({ onUserCreated }) {
   const [form, setForm] = useState({

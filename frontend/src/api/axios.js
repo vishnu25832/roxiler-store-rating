@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://roxiler-store-rating-47np.onrender.com/api',
+  const API_URL = import.meta.env.VITE_API_URL;
   headers: {
     'Content-Type': 'application/json'
   }

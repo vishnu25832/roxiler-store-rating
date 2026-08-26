@@ -2,8 +2,7 @@ import { useEffect, useState } from 'react';
 import axios from 'axios';
 import { useAuth } from '../context/useAuth';
 
-const API_URL = 'https://roxiler-store-rating-47np.onrender.com/api';
-
+const API_URL = import.meta.env.VITE_API_URL;
 function OwnerDashboard() {
   const { user, logout } = useAuth();
 
